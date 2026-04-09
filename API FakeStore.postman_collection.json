@@ -1,0 +1,78 @@
+{
+  "info": {
+    "_postman_id": "b71a3861-d0aa-48b7-9823-8f1190da9e50",
+    "name": "API FakeStore",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "2612181",
+    "_collection_link": "https://go.postman.co/collection/2612181-b71a3861-d0aa-48b7-9823-8f1190da9e50?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Consulta de produtos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://fakestoreapi.com/products",
+          "protocol": "https",
+          "host": [
+            "fakestoreapi",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consulta de produto por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://fakestoreapi.com/products/1",
+          "protocol": "https",
+          "host": [
+            "fakestoreapi",
+            "com"
+          ],
+          "path": [
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cadastro de produto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Camisa de malha\",\r\n  \"price\": 80,\r\n  \"description\": \"Camisa de malha na cor azul\",\r\n  \"category\": \"Camisetas\",\r\n  \"image\": \"http://example.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://fakestoreapi.com/products",
+          "protocol": "https",
+          "host": [
+            "fakestoreapi",
+            "com"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

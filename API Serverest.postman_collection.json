@@ -1,0 +1,149 @@
+{
+  "info": {
+    "_postman_id": "ce17c670-5282-4ec0-9cae-25cc1b743ddc",
+    "name": "API Serverest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "2612181",
+    "_collection_link": "https://go.postman.co/collection/2612181-ce17c670-5282-4ec0-9cae-25cc1b743ddc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Criar usuário",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Sergio Mendes\",\r\n  \"email\": \"sergio.coti@gmail.com\",\r\n  \"password\": \"@Admin123\",\r\n  \"administrador\": \"true\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://serverest.dev/usuarios",
+          "protocol": "https",
+          "host": [
+            "serverest",
+            "dev"
+          ],
+          "path": [
+            "usuarios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Autenticar Usuário",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"sergio.coti@gmail.com\",\r\n  \"password\": \"@Admin123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://serverest.dev/login",
+          "protocol": "https",
+          "host": [
+            "serverest",
+            "dev"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consulta de produtos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://serverest.dev/produtos",
+          "protocol": "https",
+          "host": [
+            "serverest",
+            "dev"
+          ],
+          "path": [
+            "produtos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cadastro de produtos",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InNlcmdpby5jb3RpQGdtYWlsLmNvbSIsInBhc3N3b3JkIjoiQEFkbWluMTIzIiwiaWF0IjoxNzc0NTI1NTcyLCJleHAiOjE3NzQ1MjYxNzJ9.QhF73CUiKEl2CWjmq-85XS8oLAITBUNEpB2wI1nDjw0",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Notebook HP\",\r\n  \"preco\": 5000,\r\n  \"descricao\": \"Notebook Core i7 com 16GB de RAM e SSD\",\r\n  \"quantidade\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://serverest.dev/produtos",
+          "protocol": "https",
+          "host": [
+            "serverest",
+            "dev"
+          ],
+          "path": [
+            "produtos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Atualizar Produto",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Notebook Asus\",\r\n  \"preco\": 4500,\r\n  \"descricao\": \"Notebook Core i5, 8GB e SSD\",\r\n  \"quantidade\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://serverest.dev/produtos/6VjziezS4GuE0Ca2",
+          "protocol": "https",
+          "host": [
+            "serverest",
+            "dev"
+          ],
+          "path": [
+            "produtos",
+            "6VjziezS4GuE0Ca2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
